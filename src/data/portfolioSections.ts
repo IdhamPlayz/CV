@@ -222,7 +222,7 @@ export const UI_COPY = {
     },
   },
   projects: {
-    kicker: { id: 'Fokus Utama Screening HRD', en: 'Featured Portfolio Works' },
+    kicker: { id: '', en: '' },
     heading: { id: 'Proyek Utama (Data Analysis & BI)', en: 'Data Analysis & BI Projects' },
     lead: {
       id: 'Implementasi SQL, Python Machine Learning, visualisasi Business Intelligence, dan analisis teknikal kuantitatif.',
