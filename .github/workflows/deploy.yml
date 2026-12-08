@@ -33,7 +33,13 @@ jobs:
         run: npm install --legacy-peer-deps
 
       - name: Build project
-        run: npx vite build --base=/MY-CV/
+        run: |
+          REPO="${GITHUB_REPOSITORY#*/}"
+          if [[ "$REPO" == *.github.io ]]; then
+            npx vite build --base=/
+          else
+            npx vite build --base="/$REPO/"
+          fi
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
