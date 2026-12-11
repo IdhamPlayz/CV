@@ -207,6 +207,22 @@ export const CvPreviewModal: React.FC<CvModalProps> = ({ open, lang, onClose }) 
                 className="h-full w-full border-0"
               />
             </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 px-6 py-3 text-xs text-slate-600 dark:text-slate-300">
+              <span>
+                {lang === 'id'
+                  ? 'Jika pratinjau PDF tidak muncul di browser HP, buka langsung atau unduh file CV.'
+                  : 'If the inline PDF preview does not display on mobile, open directly or download.'}
+              </span>
+              <a
+                href={PROFILE.contact.cvPdfPath}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#2563EB] dark:text-[#38BDF8] hover:underline whitespace-nowrap shrink-0"
+              >
+                {lang === 'id' ? 'Buka PDF di Tab Baru →' : 'Open PDF in New Tab →'}
+              </a>
+            </div>
           </motion.div>
         </motion.div>
       )}

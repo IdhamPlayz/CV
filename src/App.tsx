@@ -45,7 +45,7 @@ import { HeroRoleTyper } from './components/HeroRoleTyper';
 import { CvPreviewModal, ProjectDetailModal } from './components/Modals';
 import { NetworkBackdrop } from './components/NetworkBackdrop';
 import { ProjectVisual } from './components/ProjectVisual';
-import { TechIcon } from './components/TechIcon';
+import { GitHubLogo, LinkedInLogo, TechIcon } from './components/TechIcon';
 
 const SKILL_ICONS: Record<string, React.ReactNode> = {
   'data-bi': <BarChart3 className="h-5 w-5 text-[#3B82F6] dark:text-[#38BDF8]" />,
@@ -406,10 +406,12 @@ export default function App() {
               <div className="mx-auto max-w-6xl px-6">
                 <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
                   <div className="max-w-2xl">
-                    <p className="font-mono text-xs font-medium text-[#0D9488] dark:text-[#10B981]">
-                      {UI_COPY.projects.kicker[lang]}
-                    </p>
-                    <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-[#0F172A] dark:text-white text-balance">
+                    {UI_COPY.projects.kicker[lang] && (
+                      <p className="mb-2 font-mono text-xs font-medium text-[#0D9488] dark:text-[#10B981]">
+                        {UI_COPY.projects.kicker[lang]}
+                      </p>
+                    )}
+                    <h2 className="font-display text-3xl font-bold tracking-tight text-[#0F172A] dark:text-white text-balance">
                       {UI_COPY.projects.heading[lang]}
                     </h2>
                     <p className="mt-3 text-[15px] leading-relaxed text-slate-600 dark:text-slate-300">
@@ -871,19 +873,21 @@ export default function App() {
                             href={PROFILE.contact.linkedinHref}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-700 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-[#3B82F6] hover:text-[#2563EB] dark:hover:text-[#38BDF8] transition-colors"
+                            className="inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-[#0A66C2] hover:text-[#0A66C2] dark:hover:text-[#38BDF8] transition-colors"
                           >
-                            LinkedIn
-                            <ExternalLink className="h-3 w-3" />
+                            <LinkedInLogo className="h-4 w-4 shrink-0" />
+                            <span>LinkedIn</span>
+                            <ExternalLink className="h-3 w-3 opacity-70" />
                           </a>
                           <a
                             href={PROFILE.contact.githubHref}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-700 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-[#3B82F6] hover:text-[#2563EB] dark:hover:text-[#38BDF8] transition-colors"
+                            className="inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 px-3.5 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-slate-400 dark:hover:border-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors"
                           >
-                            GitHub
-                            <ExternalLink className="h-3 w-3" />
+                            <GitHubLogo className="h-4 w-4 shrink-0" />
+                            <span>GitHub</span>
+                            <ExternalLink className="h-3 w-3 opacity-70" />
                           </a>
                         </div>
                       </div>
@@ -1007,22 +1011,6 @@ export default function App() {
                   className="hover:text-slate-900 dark:hover:text-white transition-colors"
                 >
                   {UI_COPY.nav.skills[lang]}
-                </a>
-                <a
-                  href={PROFILE.contact.linkedinHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-slate-900 dark:hover:text-white transition-colors"
-                >
-                  LinkedIn
-                </a>
-                <a
-                  href={PROFILE.contact.githubHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-slate-900 dark:hover:text-white transition-colors"
-                >
-                  GitHub
                 </a>
                 <button
                   type="button"

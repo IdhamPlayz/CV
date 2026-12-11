@@ -22,7 +22,7 @@ const FLOATING_LOGOS = [
     yOffset: 6,
   },
   {
-    label: 'Power BI',
+    label: 'C++',
     pos: 'bottom-24 -right-4',
     delay: 1.1,
     yOffset: -5,
@@ -95,7 +95,7 @@ export const HeroPortraitCard: React.FC<HeroPortraitCardProps> = ({
           <div className="absolute inset-x-0 bottom-0 p-4 flex flex-wrap items-end justify-between gap-3">
             <div>
               <p className="font-mono text-xs font-medium text-[#34D399]">
-                Python · SQL · Power BI · Tableau · Java
+                Python · SQL · C++ · Java · JavaScript · Power BI
               </p>
               <p className="mt-1 text-xs text-slate-200">
                 {UI_COPY.hero.portraitCaption[lang]}
