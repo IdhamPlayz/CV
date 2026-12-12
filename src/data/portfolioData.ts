@@ -68,7 +68,7 @@ export const PROFILE = {
     linkedinHref: 'https://www.linkedin.com/in/teuku-muhammad-idham-khalid-49066b1b1/',
     githubHref: 'https://github.com/IdhamPlayz',
     location: 'Permata Safira Regency, Block F7 No. 1 (Serang, Banten)',
-    photoPath: `${import.meta.env.BASE_URL}assets/aistudio/Gemini_Generated_Image_u39b02u39b02u39b_8e31ad1c.jpeg`,
+    photoPath: `${import.meta.env.BASE_URL}assets/aistudio/idham.jpeg`,
     cvPdfPath: `${import.meta.env.BASE_URL}assets/aistudio/Teuku_Muhammad_Idham_Khalid_-_Resume_5604bfd7.pdf`,
     cvFilename: 'Teuku_Muhammad_Idham_Khalid_-_Resume.pdf',
   },
