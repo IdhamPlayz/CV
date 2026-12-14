@@ -69,7 +69,7 @@ export const PROFILE = {
     githubHref: 'https://github.com/IdhamPlayz',
     location: 'Permata Safira Regency, Block F7 No. 1 (Serang, Banten)',
     photoPath: `${import.meta.env.BASE_URL}assets/idham.jpeg`,
-    cvPdfPath: `${import.meta.env.BASE_URL}assets/Teuku_Muhammad_Idham_Khalid_Resume.pdf',
+    cvPdfPath: `${import.meta.env.BASE_URL}assets/Teuku_Muhammad_Idham_Khalid_Resume.pdf`,
   },
 };
 
